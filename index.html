@@ -1,0 +1,13 @@
+<html>
+  <body style='background:black;color:white;text-align:center;'>
+    <h1 id='msg'>Click me for chance</h1>
+    <script>
+      document.body.onclick = ()=>{
+        let r=Math.random();
+        if(r<0.33){document.body.style.background='hotpink';msg.innerText='Fortune smiles upon you.';}
+        else if(r<0.66){document.body.style.background='skyblue';msg.innerText='Try again...';}
+        else{document.body.style.background='lime';msg.innerText='Glitch in the system!';}
+      }
+    </script>
+  </body>
+</html>
